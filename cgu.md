@@ -9,7 +9,7 @@ permalink: /cgu/
 ## 1. Qui édite Aristocles
 
 Aristocles est édité par **ARISTOLAB**, société par actions simplifiée (SAS) au capital de
-CAPITAL euros, immatriculée au RCS de Bordeaux sous le numéro 132 361 056, dont le siège est
+1 000 euros, immatriculée au RCS de Bordeaux sous le numéro 132 361 056, dont le siège est
 au 16 place des Quinconces, 33000 Bordeaux. Président : Florian Blanc. Contact :
 [contact@aristocles.app](mailto:contact@aristocles.app).
 
