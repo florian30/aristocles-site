@@ -18,6 +18,7 @@ familles.
   l'application traite, qui le reçoit, combien de temps c'est conservé, et vos droits.
 - [Conditions générales d'utilisation]({{ '/cgu/' | relative_url }}) — les règles d'usage
   de l'application pendant la bêta.
+- [Mentions légales]({{ '/mentions-legales/' | relative_url }}) — qui édite Aristocles.
 
 ## Contact
 
