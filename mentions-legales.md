@@ -9,7 +9,7 @@ permalink: /mentions-legales/
 ## Éditeur
 
 Le site et l'application Aristocles sont édités par **ARISTOLAB**, société par actions
-simplifiée (SAS) au capital de CAPITAL euros.
+simplifiée (SAS) au capital de 1 000 euros.
 
 - Immatriculée au RCS de Bordeaux sous le numéro 132 361 056
 - Siège : 16 place des Quinconces, 33000 Bordeaux
