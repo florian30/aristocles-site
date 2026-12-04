@@ -10,7 +10,7 @@ permalink: /cgu/
 
 Aristocles est édité par **ARISTOLAB**, société par actions simplifiée (SAS) au capital de
 1 000 euros, immatriculée au RCS de Bordeaux sous le numéro 132 361 056, dont le siège est
-au 16 place des Quinconces, 33000 Bordeaux. Président : Florian Blanc. Contact :
+au 16 place des Quinconces, 33000 Bordeaux. Contact :
 [contact@aristocles.app](mailto:contact@aristocles.app).
 
 Dans ce texte, « nous » désigne l'éditeur. « Vous » désigne le parent qui ouvre le compte.
