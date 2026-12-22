@@ -5,3 +5,6 @@ lang: fr
 theme: minima
 baseurl: /aristocles-site
 url: https://florian30.github.io
+# Depuis le 22 décembre 2026, chaque page renvoie vers aristocles.app (site officiel).
+plugins:
+  - jekyll-redirect-from
